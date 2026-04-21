@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamaleshwari P | Full-Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">KP<span>.</span></span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">KP<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"><span>01.</span> About</a></li>
+        <li><a href="#experience"><span>02.</span> Experience</a></li>
+        <li><a href="#projects"><span>03.</span> Projects</a></li>
+        <li><a href="#skills"><span>04.</span> Skills</a></li>
+        <li><a href="#certifications"><span>05.</span> Certifications</a></li>
+        <li><a href="#contact" class="btn-nav">Hire Me</a></li>
+        <li><a href="https://github.com/Kamali1605" target="_blank" class="btn-nav" style="margin-left:0.25rem"><i class="fab fa-github"></i></a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-wrapper">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for opportunities · 2027 Graduate
+        </div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">
+          <span class="name-line">Kamaleshwari</span>
+          <span class="name-line accent-line">P.</span>
+        </h1>
+        <div class="hero-typewriter">
+          <span class="tw-static">I build </span>
+          <span class="tw-dynamic" id="typewriter"></span>
+          <span class="tw-cursor">|</span>
+        </div>
+        <p class="hero-sub">
+          Full-Stack Developer specializing in <strong>Next.js</strong> & <strong>Django</strong>.
+          Turning complex problems into elegant, scalable web solutions.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">
+            <span>View My Work</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn-ghost">
+            <span>Let's Talk</span>
+          </a>
+          <a href="https://github.com/Kamali1605" target="_blank" class="btn-ghost">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hs"><span class="hs-num">9.5</span><span class="hs-label">CGPA</span></div>
+          <div class="hs-divider"></div>
+          <div class="hs"><span class="hs-num">2+</span><span class="hs-label">Projects</span></div>
+          <div class="hs-divider"></div>
+          <div class="hs"><span class="hs-num">4+</span><span class="hs-label">Certifications</span></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <div class="avatar-initials">KP</div>
+          </div>
+          <svg class="ring-svg" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="url(#ringGrad)" stroke-width="1.5" stroke-dasharray="6 4"/>
+          </svg>
+          <div class="orbit-dot" style="--angle:0deg"><span></span></div>
+          <div class="orbit-dot" style="--angle:120deg"><span></span></div>
+          <div class="orbit-dot" style="--angle:240deg"><span></span></div>
+        </div>
+        <div class="floating-card fc1">
+          <i class="fab fa-react"></i>
+          <span>Next.js</span>
+        </div>
+        <div class="floating-card fc2">
+          <i class="fab fa-python"></i>
+          <span>Django</span>
+        </div>
+        <div class="floating-card fc3">
+          <i class="fas fa-brain"></i>
+          <span>AI / NLP</span>
+        </div>
+        <div class="floating-card fc4">
+          <i class="fas fa-star" style="color:#f59e0b"></i>
+          <span>9.5 CGPA</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">01 — About Me</div>
+        <h2 class="section-title">The Person Behind the Code</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <span>KP</span>
+            </div>
+            <div class="about-img-border"></div>
+            <div class="about-img-dot dot-tl"></div>
+            <div class="about-img-dot dot-br"></div>
+          </div>
+        </div>
+        <div class="about-right reveal">
+          <p class="about-lead">
+            I'm a Computer Science student at <strong>SRM IST-Ramapuram</strong> with a CGPA of <strong>9.5/10</strong>, graduating in 2027.
+          </p>
+          <p class="about-body">
+            I specialize in building full-stack web applications — from pixel-perfect responsive UIs to robust, scalable backend systems. My work spans AI-powered tools, data-driven platforms, and clean REST APIs.
+          </p>
+          <p class="about-body">
+            Currently interning at <strong>O2 Saver</strong> on the DoctPro project, where I contribute to real-world feature development and collaborate with cross-functional teams.
+          </p>
+          <div class="about-details">
+            <div class="detail-row">
+              <div class="detail-item"><i class="fas fa-map-marker-alt"></i><span>Chennai, India</span></div>
+              <div class="detail-item"><i class="fas fa-graduation-cap"></i><span>B.Tech CSE · 2027</span></div>
+            </div>
+            <div class="detail-row">
+              <div class="detail-item"><i class="fas fa-envelope"></i><span>kp7861@srmist.edu.in</span></div>
+              <div class="detail-item"><i class="fas fa-language"></i><span>English · Tamil</span></div>
+            </div>
+          </div>
+          <button onclick="document.getElementById('resumeModal').classList.add('open')" class="btn-primary" style="margin-top:1.5rem; display:inline-flex;">
+            <span>View Resume</span><i class="fas fa-eye"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">02 — Experience</div>
+        <h2 class="section-title">Where I've Made an Impact</h2>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-left">
+          <div class="exp-logo"><i class="fas fa-heartbeat"></i></div>
+          <div class="exp-line"></div>
+        </div>
+        <div class="exp-right">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Software Coordinator Intern</h3>
+              <p class="exp-company">O2 Saver <span>· DoctPro Project</span></p>
+            </div>
+            <div class="exp-meta">
+              <span class="exp-date"><i class="fas fa-calendar-alt"></i> Jan 2026 – Present</span>
+              <span class="exp-location"><i class="fas fa-map-marker-alt"></i> Chennai</span>
+              <span class="exp-badge">Part-time</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Contributing to the development and improvement of web application features for the DoctPro healthcare platform. Building responsive user interfaces and collaborating with the team to enhance system functionality and user experience.
+          </p>
+          <div class="exp-highlights">
+            <div class="highlight-item"><i class="fas fa-check-circle"></i> Built responsive UI components for DoctPro</div>
+            <div class="highlight-item"><i class="fas fa-check-circle"></i> Collaborated on backend feature development</div>
+            <div class="highlight-item"><i class="fas fa-check-circle"></i> Enhanced system functionality and UX</div>
+          </div>
+          <div class="exp-tags">
+            <span>Web Development</span><span>UI/UX</span><span>Team Collaboration</span><span>Healthcare Tech</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">03 — Projects</div>
+        <h2 class="section-title">Things I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Featured -->
+        <div class="project-card project-featured reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon-wrap"><i class="fas fa-brain"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Kamali1605" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-featured-badge">⭐ Featured Project</div>
+          <h3 class="project-title">AI-Enabled Resume Analysis & Candidate Evaluation System</h3>
+          <p class="project-desc">
+            An intelligent recruitment tool that extracts key information from resumes using NLP techniques to assess candidate suitability — providing data-driven insights for efficient hiring decisions.
+          </p>
+          <div class="project-impact">
+            <div class="impact-item"><i class="fas fa-robot"></i> AI-Powered Parsing</div>
+            <div class="impact-item"><i class="fas fa-chart-bar"></i> NLP Scoring</div>
+            <div class="impact-item"><i class="fas fa-users"></i> Recruitment Insights</div>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>Next.js</span><span>Django</span><span>DRF</span><span>SQLite</span>
+              <span>PyPDF2</span><span>NLTK</span><span>spaCy</span><span>Pandas</span>
+            </div>
+            <span class="project-date">Jan – Mar 2026</span>
+          </div>
+        </div>
+
+        <!-- Regular -->
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon-wrap alt"><i class="fas fa-users-cog"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Kamali1605" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Student Management System</h3>
+          <p class="project-desc">
+            A full-featured system to manage student records — registration, updates, and data retrieval — with a clean interface and local server connectivity via XAMPP.
+          </p>
+          <div class="project-impact">
+            <div class="impact-item"><i class="fas fa-database"></i> MySQL Backend</div>
+            <div class="impact-item"><i class="fas fa-desktop"></i> Responsive UI</div>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span>
+              <span>JavaScript</span><span>Bootstrap</span>
+            </div>
+            <span class="project-date">Sep – Nov 2025</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">04 — Skills</div>
+        <h2 class="section-title">My Tech Stack</h2>
+      </div>
+      <div class="skills-wrapper">
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+            <h3>Languages & Frameworks</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item" data-level="90"><div class="si-top"><span class="si-name"><i class="fab fa-js"></i> JavaScript</span><span class="si-pct">90%</span></div><div class="si-bar"><div class="si-fill" style="--w:90%"></div></div></div>
+            <div class="skill-item" data-level="88"><div class="si-top"><span class="si-name"><i class="fab fa-python"></i> Python</span><span class="si-pct">88%</span></div><div class="si-bar"><div class="si-fill" style="--w:88%"></div></div></div>
+            <div class="skill-item" data-level="85"><div class="si-top"><span class="si-name"><i class="fab fa-react"></i> React / Next.js</span><span class="si-pct">85%</span></div><div class="si-bar"><div class="si-fill" style="--w:85%"></div></div></div>
+            <div class="skill-item" data-level="82"><div class="si-top"><span class="si-name"><i class="fas fa-server"></i> Django / DRF</span><span class="si-pct">82%</span></div><div class="si-bar"><div class="si-fill" style="--w:82%"></div></div></div>
+            <div class="skill-item" data-level="80"><div class="si-top"><span class="si-name"><i class="fas fa-database"></i> SQL</span><span class="si-pct">80%</span></div><div class="si-bar"><div class="si-fill" style="--w:80%"></div></div></div>
+            <div class="skill-item" data-level="78"><div class="si-top"><span class="si-name"><i class="fas fa-wind"></i> Tailwind CSS</span><span class="si-pct">78%</span></div><div class="si-bar"><div class="si-fill" style="--w:78%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon alt"><i class="fas fa-tools"></i></div>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-bubbles">
+            <div class="skill-bubble"><i class="fab fa-github"></i><span>GitHub</span></div>
+            <div class="skill-bubble"><i class="fas fa-vial"></i><span>Postman</span></div>
+            <div class="skill-bubble"><i class="fas fa-code"></i><span>VS Code</span></div>
+            <div class="skill-bubble"><i class="fas fa-robot"></i><span>Claude AI</span></div>
+            <div class="skill-bubble"><i class="fas fa-plug"></i><span>REST APIs</span></div>
+            <div class="skill-bubble"><i class="fas fa-layer-group"></i><span>Full-Stack</span></div>
+            <div class="skill-bubble"><i class="fas fa-brain"></i><span>NLP</span></div>
+            <div class="skill-bubble"><i class="fas fa-sitemap"></i><span>System Design</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">05 — Certifications</div>
+        <h2 class="section-title">Credentials & Learning</h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card reveal" onclick="openCert('accenture')">
+          <div class="cert-ribbon"></div>
+          <div class="cert-top">
+            <div class="cert-icon-wrap"><i class="fas fa-laptop-code"></i></div>
+            <span class="cert-date">Jul 2025</span>
+          </div>
+          <h3>Developer & Technology Job Simulation</h3>
+          <p class="cert-issuer"><i class="fas fa-building"></i> Accenture · Forage</p>
+          <span class="cert-btn"><i class="fas fa-eye"></i> View Certificate</span>
+        </div>
+        <div class="cert-card reveal" onclick="openCert('nptel1')">
+          <div class="cert-ribbon"></div>
+          <div class="cert-top">
+            <div class="cert-icon-wrap"><i class="fas fa-chart-line"></i></div>
+            <span class="cert-date">Jul–Sep 2024</span>
+          </div>
+          <h3>Data Science for Engineers</h3>
+          <p class="cert-issuer"><i class="fas fa-university"></i> NPTEL · IIT Madras</p>
+          <span class="cert-btn"><i class="fas fa-eye"></i> View Certificate</span>
+        </div>
+        <div class="cert-card reveal" onclick="openCert('nptel2')">
+          <div class="cert-ribbon"></div>
+          <div class="cert-top">
+            <div class="cert-icon-wrap"><i class="fas fa-database"></i></div>
+            <span class="cert-date">Jan–Mar 2025</span>
+          </div>
+          <h3>Database Management System</h3>
+          <p class="cert-issuer"><i class="fas fa-university"></i> NPTEL · IIT Kharagpur</p>
+          <span class="cert-btn"><i class="fas fa-eye"></i> View Certificate</span>
+        </div>
+        <div class="cert-card reveal" onclick="openCert('infosys')">
+          <div class="cert-ribbon"></div>
+          <div class="cert-top">
+            <div class="cert-icon-wrap"><i class="fab fa-js-square"></i></div>
+            <span class="cert-date">Jul 2025</span>
+          </div>
+          <h3>Rapid Web App Development with TypeScript</h3>
+          <p class="cert-issuer"><i class="fas fa-building"></i> Infosys Springboard</p>
+          <span class="cert-btn"><i class="fas fa-eye"></i> View Certificate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">06 — Contact</div>
+        <h2 class="section-title">Let's Work Together</h2>
+      </div>
+      <div class="contact-solo reveal">
+        <p class="contact-lead">
+          I'm actively looking for internship and full-time opportunities. If you have a role that fits, I'd love to connect.
+        </p>
+        <p class="contact-body">
+          Whether it's a quick question or a full project discussion — my inbox is always open.
+        </p>
+        <div class="contact-items">
+          <a href="https://github.com/Kamali1605" target="_blank" class="contact-item">
+            <div class="ci-icon"><i class="fab fa-github"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">GitHub</span>
+              <span class="ci-value">github.com/Kamali1605</span>
+            </div>
+            <i class="fas fa-arrow-right ci-arrow"></i>
+          </a>
+          <a href="mailto:kp7861@srmist.edu.in" class="contact-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Email</span>
+              <span class="ci-value">kp7861@srmist.edu.in</span>
+            </div>
+            <i class="fas fa-arrow-right ci-arrow"></i>
+          </a>
+          <a href="tel:8939541061" class="contact-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Phone</span>
+              <span class="ci-value">+91 8939541061</span>
+            </div>
+            <i class="fas fa-arrow-right ci-arrow"></i>
+          </a>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Location</span>
+              <span class="ci-value">Chennai, India</span>
+            </div>
+          </div>
+        </div>
+        <a href="mailto:kp7861@srmist.edu.in" class="btn-primary btn-large" style="margin-top:2rem; display:inline-flex;">
+          <span>Say Hello</span><i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">KP<span>.</span></div>
+      <p>Designed & Built by <strong>Kamaleshwari P</strong> · B.Tech CSE · SRM IST · 2027</p>
+      <p class="footer-copy">© 2026 · Made with <i class="fas fa-heart" style="color:#f43f5e"></i> in Chennai &nbsp;·&nbsp; <a href="https://github.com/Kamali1605" target="_blank" style="color:var(--accent2)"><i class="fab fa-github"></i> Kamali1605</a></p>
+    </div>
+  </footer>
+
+  <!-- CERTIFICATE MODALS -->
+  <div class="cert-modal" id="certModal" onclick="if(event.target===this)closeCert()">
+    <div class="cm-card" id="cmCard"></div>
+  </div>
+
+  <!-- Accenture Certificate -->
+  <template id="cert-accenture">
+    <button class="cm-close" onclick="closeCert()"><i class="fas fa-times"></i></button>
+    <div class="cm-cert accenture-cert">
+      <div class="cm-cert-header accenture-header">
+        <div class="acc-logo-row">
+          <div class="acc-logo">accenture<span>&gt;</span></div>
+          <div class="forage-badge">
+            <i class="fas fa-gem"></i>
+            <div><strong>Forage</strong><small>Inspiring and empowering future professionals</small></div>
+          </div>
+        </div>
+        <hr class="acc-divider"/>
+      </div>
+      <div class="cm-cert-body">
+        <h1 class="cm-name">Kamaleshwari</h1>
+        <h2 class="cm-course">Developer and Technology Job Simulation</h2>
+        <p class="cm-type">Certificate of Completion</p>
+        <p class="cm-date">July 29th, 2025</p>
+        <hr class="acc-divider"/>
+        <p class="cm-tasks-intro">Over the period of July 2025, Kamaleshwari has completed practical tasks in:</p>
+        <div class="cm-tasks-grid">
+          <ul>
+            <li>Discover Career Opportunities in Technology</li>
+            <li>The Software Development Lifecycle (SDLC)</li>
+            <li>Software Development Methodologies: Waterfall and Agile</li>
+            <li>The Software Testing Lifecycle (STLC)</li>
+            <li>Algorithmic Thinking</li>
+          </ul>
+          <ul>
+            <li>Code Debugging</li>
+            <li>Knowledge Check</li>
+          </ul>
+        </div>
+        <div class="cm-signatories">
+          <div class="cm-sig"><div class="cm-sig-line"></div><strong>Shaheen Sayed</strong><small>Senior Managing Director – Technology, UKI Lead</small></div>
+          <div class="cm-sig"><div class="cm-sig-line"></div><strong>Tom Brunskill</strong><small>CEO, Co-Founder of Forage</small></div>
+        </div>
+        <p class="cm-verify">Enrolment Verification Code: r3Ka53Rh5rjfw939a &nbsp;|&nbsp; User Verification Code: 5LcpNsTNHhb8Xp2xt &nbsp;|&nbsp; Issued by Forage</p>
+      </div>
+    </div>
+  </template>
+
+  <!-- NPTEL Data Science Certificate -->
+  <template id="cert-nptel1">
+    <button class="cm-close" onclick="closeCert()"><i class="fas fa-times"></i></button>
+    <div class="cm-cert nptel-cert">
+      <div class="nptel-top-bar"></div>
+      <div class="cm-cert-body nptel-body">
+        <div class="nptel-header-row">
+          <div class="nptel-logo-wrap">
+            <div class="nptel-logo">NPTEL ONLINE CERTIFICATION</div>
+            <small>Funded by the MoE, Govt. of India</small>
+          </div>
+          <div class="nptel-skill-india">Skill India</div>
+        </div>
+        <p class="nptel-awarded">This certificate is awarded to</p>
+        <h1 class="cm-name nptel-name">KAMALESHWARI P</h1>
+        <p class="nptel-completing">for successfully completing the course</p>
+        <h2 class="cm-course nptel-course">Data Science for Engineers</h2>
+        <div class="nptel-score-box">
+          <p>with a consolidated score of <strong>52%</strong></p>
+          <table class="nptel-table">
+            <tr><td>Online Assignments</td><td>18.04/25</td><td>Proctored Exam</td><td>34.44/75</td></tr>
+          </table>
+          <p>Total number of candidates certified in this course: <strong>3812</strong></p>
+        </div>
+        <div class="nptel-footer-row">
+          <div class="nptel-iit"><i class="fas fa-university"></i> Indian Institute of Technology Madras</div>
+          <div class="nptel-period"><strong>Jul–Sep 2024</strong><br/><small>(8 week course)</small></div>
+          <div class="nptel-coord"><strong>Prof. Vignesh Muthuvijayan</strong><small>NPTEL Coordinator, IIT Madras</small></div>
+        </div>
+        <p class="cm-verify">Roll No: NPTEL24CS133S433111084</p>
+      </div>
+    </div>
+  </template>
+
+  <!-- NPTEL DBMS Certificate -->
+  <template id="cert-nptel2">
+    <button class="cm-close" onclick="closeCert()"><i class="fas fa-times"></i></button>
+    <div class="cm-cert nptel-cert">
+      <div class="nptel-top-bar"></div>
+      <div class="cm-cert-body nptel-body">
+        <div class="nptel-header-row">
+          <div class="nptel-logo-wrap">
+            <div class="nptel-logo">NPTEL ONLINE CERTIFICATION</div>
+            <small>Funded by the MoE, Govt. of India</small>
+          </div>
+          <div class="nptel-skill-india">Skill India</div>
+        </div>
+        <p class="nptel-awarded">This certificate is awarded to</p>
+        <h1 class="cm-name nptel-name">KAMALESHWARI P</h1>
+        <p class="nptel-completing">for successfully completing the course</p>
+        <h2 class="cm-course nptel-course">Data Base Management System</h2>
+        <div class="nptel-score-box">
+          <p>with a consolidated score of <strong>52%</strong></p>
+          <table class="nptel-table">
+            <tr><td>Online Assignments</td><td>20.42/25</td><td>Proctored Exam</td><td>31.5/75</td></tr>
+          </table>
+          <p>Total number of candidates certified in this course: <strong>8423</strong></p>
+        </div>
+        <div class="nptel-footer-row">
+          <div class="nptel-iit"><i class="fas fa-university"></i> Indian Institute of Technology Kharagpur</div>
+          <div class="nptel-period"><strong>Jan–Mar 2025</strong><br/><small>(8 week course)</small></div>
+          <div class="nptel-coord"><strong>Prof. Haimanti Banerji</strong><small>Coordinator, NPTEL, IIT Kharagpur</small></div>
+        </div>
+        <p class="cm-verify">Roll No: NPTEL25CS18S143301889</p>
+      </div>
+    </div>
+  </template>
+
+  <!-- Infosys Certificate -->
+  <template id="cert-infosys">
+    <button class="cm-close" onclick="closeCert()"><i class="fas fa-times"></i></button>
+    <div class="cm-cert infosys-cert">
+      <div class="infosys-header">
+        <div class="infosys-logo">Infos<span>y</span>s</div>
+        <small>Navigate your next</small>
+      </div>
+      <div class="cm-cert-body infosys-body">
+        <div class="infosys-track-top">| | | | | | | | | | COURSE COMPLETION CERTIFICATE | | | | | | | | | |</div>
+        <p class="infosys-awarded">The certificate is awarded to</p>
+        <h1 class="cm-name infosys-name">Kamaleshwari P</h1>
+        <p class="infosys-completing">for successfully completing the course</p>
+        <h2 class="cm-course infosys-course">Rapid Web Application Development with TypeScript 2.x</h2>
+        <p class="infosys-date">on July 27, 2025</p>
+        <div class="infosys-brand">Infosys | Springboard</div>
+        <p class="infosys-congrats">Congratulations! You make us proud!</p>
+        <div class="infosys-sig-row">
+          <div class="cm-sig"><div class="cm-sig-line"></div><strong>Thirumala Arohi</strong><small>Executive Vice President and Global Head<br/>Education, Training & Assessment (ETA)<br/>Infosys Limited</small></div>
+        </div>
+        <p class="cm-verify">Issued on: Tuesday, July 29, 2025 &nbsp;|&nbsp; Verify at: verify.onwingspan.com</p>
+      </div>
+    </div>
+  </template>
+
+  <!-- RESUME MODAL -->
+  <div class="resume-modal" id="resumeModal">
+    <div class="rm-overlay" onclick="document.getElementById('resumeModal').classList.remove('open')"></div>
+    <div class="rm-card">
+      <button class="rm-close" onclick="document.getElementById('resumeModal').classList.remove('open')">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="rm-body">
+
+        <div class="rm-header">
+          <h1>Kamaleshwari P</h1>
+          <div class="rm-contact-line">
+            <span><i class="fas fa-envelope"></i> kp7861@srmist.edu.in</span>
+            <span><i class="fas fa-phone"></i> 8939541061</span>
+            <span><i class="fas fa-calendar-alt"></i> 2027</span>
+            <span><i class="fas fa-map-marker-alt"></i> 16/17 Perumal Nagar, Kolathur, Chennai</span>
+          </div>
+          <p class="rm-degree">B.Tech, Computer Science and Engineering</p>
+        </div>
+
+        <div class="rm-section">
+          <h2><i class="fas fa-user"></i> Summary</h2>
+          <p>Aspiring Software Developer with hands-on experience in building full-stack web applications using Next.js and Django. Skilled in designing responsive user interfaces, developing scalable backend systems, and implementing end-to-end application workflows. Strong understanding of system design, problem-solving, and modern web technologies. Passionate about building efficient, user-friendly solutions and continuously learning to grow as a software engineer.</p>
+        </div>
+
+        <div class="rm-section">
+          <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+          <div class="rm-edu-item">
+            <div class="rm-row"><strong>SRM IST-Ramapuram</strong><span>2027</span></div>
+            <div class="rm-sub">B.Tech · Computer Science and Engineering <span class="rm-badge">CGPA — 9.5/10</span></div>
+          </div>
+          <div class="rm-edu-item">
+            <div class="rm-row"><strong>Everwin Vidyashram</strong><span>2023</span></div>
+            <div class="rm-sub">Class XII - CBSE · Biomaths · Chennai <span class="rm-badge">75.6%</span></div>
+          </div>
+        </div>
+
+        <div class="rm-section">
+          <h2><i class="fas fa-briefcase"></i> Experience</h2>
+          <div class="rm-exp-item">
+            <div class="rm-row"><strong>O2 Saver</strong><span>Jan 2026 – Present</span></div>
+            <div class="rm-sub">Software Coordinator · Intern · Part-time · Chennai</div>
+            <p class="rm-desc">Worked as a Software Engineer Intern at O2 Saver on the DoctPro project, where I contributed to developing and improving web application features, built responsive user interfaces, and collaborated with the team to enhance system functionality and user experience.</p>
+          </div>
+        </div>
+
+        <div class="rm-section">
+          <h2><i class="fas fa-code"></i> Projects</h2>
+          <div class="rm-proj-item">
+            <div class="rm-row"><strong>AI-Enabled Intelligent Resume Analysis and Candidate Evaluation System</strong><span>Jan 2026 – Mar 2026</span></div>
+            <div class="rm-sub">Artificial Intelligence and Natural Language Processing</div>
+            <p class="rm-tech">Next.js (React), Django, Django REST Framework, SQLite, PyPDF2, python-docx, NLTK/spaCy, Pandas, NumPy, Git</p>
+            <p class="rm-desc">Developed an AI-enabled Resume Analysis and Candidate Evaluation System that extracts key information from resumes and uses NLP techniques to assess candidate suitability, providing insights to support efficient and accurate recruitment decisions.</p>
+          </div>
+          <div class="rm-proj-item">
+            <div class="rm-row"><strong>Student Management System</strong><span>Sep 2025 – Nov 2025</span></div>
+            <div class="rm-sub">Web Development</div>
+            <p class="rm-tech">HTML, CSS, JavaScript, Bootstrap, PHP, MySQL, XAMPP</p>
+            <p class="rm-desc">Developed a Student Management System using PHP and MySQL to efficiently manage student records, including registration, updates, and data retrieval, with a user-friendly interface and XAMPP used for local server and database connectivity.</p>
+          </div>
+        </div>
+
+        <div class="rm-section">
+          <h2><i class="fas fa-tools"></i> Skills</h2>
+          <div class="rm-skills-grid">
+            <div><strong>Tools & Technologies:</strong> GitHub, Postman, VS Code, Git, Claude</div>
+            <div><strong>Programming Languages:</strong> React.js, Python, SQL, Django, Next.js, Tailwind CSS, JavaScript</div>
+            <div><strong>Domain Knowledge:</strong> API Integration, Backend Development</div>
+          </div>
+        </div>
+
+        <div class="rm-section">
+          <h2><i class="fas fa-certificate"></i> Certifications</h2>
+          <div class="rm-cert-list">
+            <div class="rm-cert-item"><span>Data Science for Engineers</span><span class="rm-cert-meta">NPTEL · Oct 2024</span></div>
+            <div class="rm-cert-item"><span>Database Management System</span><span class="rm-cert-meta">NPTEL · Nov 2025</span></div>
+            <div class="rm-cert-item"><span>Rapid Web Application Development with TypeScript</span><span class="rm-cert-meta">Infosys Springboard · Jul 2025</span></div>
+            <div class="rm-cert-item"><span>Developer and Technology Job Simulation</span><span class="rm-cert-meta">Accenture · Jul 2025</span></div>
+          </div>
+        </div>
+
+        <div class="rm-section">
+          <h2><i class="fas fa-language"></i> Languages</h2>
+          <p>English <em>(Professional Working Proficiency)</em> &nbsp;·&nbsp; Tamil <em>(Native Proficiency)</em></p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
